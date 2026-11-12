@@ -1,0 +1,183 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) Суточные температуры. Прочитайте n и n целых. Напечатайте сумму. Ноль в сумму входит,
+    // отрицательные тоже. Первый запуск: 4, затем −2 5 5 0. Второй: n равно 0.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > CAP) {
+    //    cout << "нет набора" << endl;
+    //    return 0;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1) {
+    //    cin >> a[i];
+    //}
+
+    //int sum = 0;
+
+    //for (int i = 0; i < n; i = i + 1) {
+    //    sum = sum + a[i];
+    //}
+
+    //cout << sum << endl;
+
+
+    // 2) Средняя скорость, целое деление. Прочитайте n и n скоростей.
+    // Первой строкой сумма, второй — sum / n. Ввод 3, затем 10 20 30.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+    
+    //for (int i = 0; i < n; i = i + 1) {
+    //    cin >> a[i];
+    //}
+
+    //int sum = 0;
+
+    //for (int i = 0; i < n; i = i + 1) {
+    //    sum = sum + a[i];
+    //}
+
+    //int average = sum / n;
+
+    //cout << sum << endl;
+    //cout << average << endl;
+
+
+    // 3) Первый индекс температуры строго выше 30. После находки цикл можно оборвать. 
+    // Если такой ячейки нет, строка «нет». Первый запуск: 5, затем 28 30 31 29 40. 
+    // Второй: 2, затем 20 20.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    cin >> a[i]; // заполнили массив
+    //}
+
+    //int foundAt = -1;
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    if (a[i] > 30)
+    //    {
+    //        foundAt = i;
+    //        break;
+    //    }
+    //}
+
+    //if (foundAt == -1)
+    //{
+    //    cout << "нет" << endl;
+    //}
+    //else
+    //{
+    //    cout << foundAt << endl;
+    //}
+
+
+    // 4) Все индексы нулевого заряда, без break: каждый подходящий индекс с новой строки.
+    // Если нулей нет, одна строка «нет». Первый запуск: 6, затем 1 0 −3 0 4 0. 
+    // Второй: 3, затем 1 2 3.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //bool found = false;
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    if (a[i] == 0)
+    //    {
+    //        cout << i << endl;
+    //        found = true;
+    //    }
+    //}
+
+    //if (found == false)
+    //{
+    //    cout << "нет" << endl;
+    //}
+
+
+    // 5) Минимальная температура и индекс первого такого значения. Сравнение строгое, 
+    // равный сосед минимум не сдвигает. Две строки: значение, затем индекс. 
+    // Ввод 4, затем 3 −1 4 −1.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //int minimum = a[0];
+    //int minIndex = 0;
+
+    //for (int i = 1; i < n; i = i + 1)
+    //{
+    //    if (a[i] < minimum)
+    //    {
+    //        minimum = a[i];
+    //        minIndex = i;
+    //    }
+    //}
+
+    //cout << minimum << endl;
+    //cout << minIndex << endl;
+
+
+    // 6) Сумма квадратов. Прочитайте n и n целых. К сумме прибавляйте a[i] * a[i],
+    // не само a[i]. Одна строка. Ввод 3, затем 2 3 4
+
+    const int CAP = 100;
+    int a[CAP];
+    int n;
+
+    cin >> n;
+
+    for (int i = 0; i < n; i = i + 1)
+    {
+        cin >> a[i];
+    }
+
+    int sum = 0;
+
+    for (int i = 0; i < n; i = i + 1)
+    {
+        sum = sum + a[i] * a[i];
+    }
+
+    cout << sum << endl;
+}
