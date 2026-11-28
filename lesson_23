@@ -1,0 +1,162 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) 
+
+    //const int MAX = 20;
+    //int a[MAX][MAX];
+    //int rows;
+    //int cols;
+
+    //cin >> rows >> cols;
+
+    //if (rows < 1 || cols < 1 || rows > MAX || cols > MAX)
+    //{
+    //    cout << "нет таблицы" << endl;
+    //    return 0;
+    //}
+
+    //int sum = 0;
+
+    //for (int i = 0; i < rows; i = i + 1) 
+    //{
+    //    for (int j = 0; j < cols; j = j + 1) 
+    //    {
+    //        a[i][j] = (i + 1) * (j + 1);
+    //        sum = sum + a[i][j];
+    //    }
+    //}
+
+    //cout << sum << endl;
+
+    // сложила все клетки таблицы в ней 3 строки и 3 столбца, значит, всего 3 * 3 = 9 чисел
+
+
+    // 2) 
+
+    //const int MAX = 20;
+    //int a[MAX][MAX];
+    //int rows;
+    //int cols;
+
+    //cin >> rows >> cols;
+
+    //if (rows < 1 || cols < 1 || rows > MAX || cols > MAX) 
+    //{
+    //    cout << "нет таблицы" << endl;
+    //    return 0;
+    //}
+
+    //for (int i = 0; i < rows; i = i + 1) 
+    //{
+    //    for (int j = 0; j < cols; j = j + 1) 
+    //    {
+    //        cin >> a[i][j];
+    //    }
+    //}
+
+    //int k;
+    //cin >> k;
+
+    //if (k < 0 || k >= rows)
+    //{
+    //    cout << "нет такой строки" << endl;
+    //    return 0;
+    //}
+
+    //int sum = 0;
+
+    //for (int j = 0; j < cols; j = j + 1)
+    //{
+    //    sum = sum + a[k][j];
+    //}
+
+    //cout << sum << endl;
+
+
+    // 3)
+
+    //const int MAX = 20;
+    //int a[MAX][MAX];
+    //int rows, cols;
+
+    //cin >> rows >> cols;
+
+    //if (rows != cols) 
+    //{
+    //    cout << "не квадрат" << endl;
+    //    return 0;
+    //}
+
+    //if (rows < 1 || rows > MAX)
+    //{
+    //    cout << "нет таблицы" << endl;
+    //    return 0;
+    //}
+
+    //for (int i = 0; i < rows; i = i + 1) 
+    //{
+    //    for (int j = 0; j < cols; j = j + 1) 
+    //    {
+    //        cin >> a[i][j];
+    //    }
+    //}
+
+    //int sum = 0;
+
+    //for (int i = 0; i < rows; i = i + 1) 
+    //{
+    //    sum = sum + a[i][rows - 1 - i];
+    //}
+
+    //cout << sum << endl;
+
+
+    //4) 
+     
+    //const int MAX = 20;
+    //int a[MAX][MAX];
+    //int rows, cols;
+
+    //cin >> rows >> cols;
+
+    //if (rows != cols) 
+    //{
+    //    cout << "не квадрат" << endl;
+    //}
+
+    //if (rows < 1 || rows > MAX) 
+    //{
+    //    cout << "нет таблицы" << endl;
+    //}
+
+    //for (int i = 0; i < rows; i = i + 1) 
+    //{
+    //    for (int j = 0; j < cols; j = j + 1) 
+    //    {
+    //        cin >> a[i][j];
+    //    }
+    //}
+
+    //int sum = 0;
+
+    //for (int i = 0; i < rows; i = i + 1) 
+    //{
+    //    for (int j = 0; j < cols; j = j + 1) 
+    //    {
+    //        if (j > i) 
+    //        {
+    //        sum = sum + a[i][j];
+    //        }
+    //    }
+    //}
+
+    //cout << sum << endl;
+
+}
