@@ -1,0 +1,171 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+void printEquals();
+void showMark();
+void printTop();
+void printBottom();
+void showScores();
+void print(long long number = 0);
+int input();
+void show_mass();
+
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) Напишите программу с функцией printEquals(). Она печатает строку из восьми знаков равенства: ========.
+    // Прототип выше main, тело ниже.В main : вызов printEquals, затем печать слова «ЗАГОЛОВОК»,
+    // затем снова printEquals. На экране три строки : ========, ЗАГОЛОВОК, ========.
+
+    //printEquals();
+    //cout << "ЗАГОЛОВОК" << endl;
+    //printEquals();
+    //}
+    //
+    //void printEquals()
+    //{
+    //  cout << "========" << endl;
+    //}
+
+
+    // 2) Функция showMark() внутри себя объявляет int mark, записывает 5 и печатает mark. Вызов из main один.
+    // На бумаге одной фразой объясните, почему строка cout << mark; в main не соберётся.В программе этой строки нет.
+    // На экране число 5.
+
+    // showMark();
+    //}
+    //
+    //void showMark()
+    //{
+    //    int mark = 5;
+    //    cout << mark << endl;
+    //}
+
+
+    // 3) Функция printTop() печатает «верх». Функция printBottom() печатает «низ». В main: printTop, затем cout << endl (пустая строка),
+    // затем printBottom. Прототипы обеих функций выше main. На экране : верх, пустая строка, низ.
+
+    //printTop();
+    //cout << endl;
+    //printBottom();
+    //}
+    //
+    //void printTop()
+    //{
+    //    cout << "верх" << endl;
+    //}
+    //
+    //void printBottom()
+    //{
+    //    cout << "низ" << endl;
+    //}
+
+
+    // 4) Функция showScores() внутри себя создаёт массив из трёх оценок: 4, 5, 3. Печатает их в одну строку через пробел. 
+    // Вызов из main с пустыми скобками. На экране одна строка : 4 5 3.
+
+    //showScores();
+    //}
+    //
+    //void showScores()
+    //{
+    //    int scores[3] = { 4, 5, 3 };
+    //
+    //    for (int i = 0; i < 3; i = i + 1) 
+    //    {
+    //        cout << scores[i] << " ";
+    //    }
+    //
+    //    cout << endl;
+    //}
+
+
+    // 5)Сделайте функцию print как на занятии (шаг 3): прототип с long long number = 0, тело ниже, печать «Ваше число = …».
+    // В main четыре вызова : print(1); print(); print(99); print(1000); На экране четыре строки : Ваше число = 1,
+    // Ваше число = 0, Ваше число = 99, Ваше число = 1000.
+
+    //print(1);
+    //print();
+    //print(99);
+    //print(1000);
+    //}
+    //
+    //void print(long long number)
+    //{
+    //    cout << "Ваше число = " << number << endl;
+    //}
+
+
+    // 6) Напишите функцию int input() по образцу с занятия: спрашивает «Введите пожалуйста число: », читает целое, возвращает его.
+    // В main дважды вызовите input, результаты положите в две переменные a и b, затем напечатайте a и b двумя строками через cout 
+    // в самом main(без функции print). Если ввели 7 и 8, на экране два запроса и две строки : 7 и 8.
+
+    //int a = input();
+    //int b = input();
+    //
+    //cout << a << endl;
+    //cout << b << endl;
+    //
+    //return 0;
+    //}
+    //
+    //int input()
+    //{
+    //int number;
+    //
+    //cout << "Введите пожалуйста число: ";
+    //cin >> number;
+    //
+    //return number;
+    //}
+
+
+    // 7) Соберите программу как на шаге 5: прототипы print, input, show_mass; в main только show_mass(); массив из трёх элементов
+    // заполняется input и печатается print. В print нет деления пополам — только вывод «Ваше число = …». Если ввели 10, 20, 30,
+    // на экране три запроса, строка «ваш массив : », затем три строки с этими числами.
+
+    //show_mass();
+    //return 0;
+    //}
+    //
+    //void print(long long number)
+    //{
+    //    cout << "ваше число = " << number << endl;
+    //}
+    //
+    //int input()
+    //{
+    //int number;
+    //
+    //cout << "введите число: ";
+    //cin >> number;
+    //
+    //return number;
+    //}
+    //
+    //void show_mass()
+    //{
+    //    const int count = 3;
+    //    int mass[count];
+    //
+    //      for (int i = 0; i < count; i = i + 1)
+    //{
+    //        mass[i] = input();
+    //}
+    //
+    //    cout << "ваш массив:" << endl;
+    //
+    //    for (int i = 0; i < count; i = i + 1) 
+    //{
+    //        print(mass[i]);
+    //}
+    //}
+}
+
+
+
+
