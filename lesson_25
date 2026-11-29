@@ -1,0 +1,145 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+int path(int speed, int time);
+int kinetic(int mass, int speed);
+int fahrenheit(int celsius);
+int larger(int a, int b);
+int gap(int a, int b);
+void addTax(int price);
+int fall(int t);
+int smaller(int a, int b);
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) Напишите функцию int path(int speed, int time). Она возвращает произведение скорости на время и сама ничего не печатает.
+    // В main прочитайте два целых и напечатайте результат.С клавиатуры вводят 12 и 5. На экране одна строка — путь.
+
+    //int speed, time;
+    //cin >> speed >> time;
+
+    //cout << path(speed, time) << endl;
+
+    // здесь }
+
+    //int path(int speed, int time)
+    //{
+    //    return speed * time;
+    //}
+
+
+    // 2) Напишите функцию int kinetic(int mass, int speed). Она возвращает mass * speed * speed / 2. Деление целое. 
+    // Функция ничего не печатает. Первый запуск : ввод 4 и 3. Второй запуск : ввод 4 и 0. По одной строке на запуск.
+
+    //int mass, speed;
+    //cin >> mass >> speed;
+
+    //cout << kinetic(mass, speed) << endl;
+
+    // здесь }
+
+
+    // 3) Напишите функцию int fahrenheit(int celsius). Сначала умножьте градусы на 9, разделите на 5 нацело, затем прибавьте 32.
+    // Это и есть возвращаемое значение. Первый запуск : ввод 10. Второй запуск : ввод 20. Печатает main, по одной строке.
+
+    //int celsius;
+    //cin >> celsius;
+
+    //cout << fahrenheit(celsius) << endl;
+    // здесь }
+
+    //int fahrenheit(int celsius)
+    //{
+    //return celsius * 9 / 5 + 32;
+    //}
+
+
+    // 4) Напишите две функции с разными именами. larger возвращает большее из двух расстояний: если первое больше, отдаёт его,
+    // иначе второе. gap возвращает разность: из большего вычитает меньшее. Оба числа в этом задании неотрицательные.
+    // С клавиатуры вводят 14 и 5. На экране две строки : сначала большее, потом разность.Печатает main.
+
+    //int a, b;
+    //cin >> a >> b;
+
+    //cout << larger(a, b) << endl;
+    //cout << gap(a, b) << endl;
+
+    //return 0;
+
+    // здесь }
+
+    //int larger(int a, int b)
+    //{
+    //    if (a > b) {
+    //        return a;
+    //    }
+    //    return b;
+    //}
+
+    //int gap(int a, int b)
+    //{
+    //    if (a > b) {
+    //        return a - b;
+    //    }
+    //    return b - a;
+    //}
+
+
+    // 5) Напишите функцию void addTax(int price). Она печатает цену плюс целую десятую часть этой цены и ничего не возвращает.
+    // Деление целое. После вызова main печатает исходную цену отдельной строкой.Параметр — копия, присваивать его внутри
+    // функции не нужно. С клавиатуры вводят 180. На экране две строки : сначала цена с наценкой, затем исходная цена.
+
+    //int price;
+    //cin >> price;
+
+    //addTax(price);
+    //cout << price << endl;
+
+    // здесь }
+
+    //void addTax(int price)
+    //{
+    //    cout << price + price / 10 << endl;
+    //}
+
+
+    // 6) Напишите функцию int fall(int t). Она возвращает 5 * t * t и ничего не печатает.В main прочитайте t.Первой строкой 
+    // напечатайте fall(t).Второй строкой напечатайте fall(t) + 1. Единицу прибавляет main, не функция.
+    // С клавиатуры вводят 3. На экране две строки.
+
+    //int t;
+    //cin >> t;
+
+    //cout << fall(t) << endl;
+    //cout << fall(t) + 1 << endl;
+
+    // здесь }
+
+    //int fall(int t)
+    //{
+    //    return 5 * t * t;
+    //}
+
+
+    // 7) Напишите функцию int smaller(int a, int b). Если первое строго меньше второго, она возвращает первое. Иначе возвращает второе.
+    // При равенстве второе совпадает с первым, на экране будет это общее значение. Первый запуск : ввод 9 и 3. 
+    // Второй запуск : ввод 5 и 5. Печатает main, по одной строке.
+
+    //int a, b;
+    //cin >> a >> b;
+
+    //cout << smaller(a, b) << endl;
+
+    // здесь }
+
+    //int smaller(int a, int b)
+    //{
+    //    if (a < b) {
+    //        return a;
+    //    }
+    //    return b;
+    //}
