@@ -1,0 +1,296 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+void printRow(int a[], int n);
+int sum(int a[], int n);
+int findFirst(int a[], int n, int x);
+void addOne(int a[], int n);
+void reverseRow(int a[], int n);
+int minValue(int a[], int n);
+void printAt(int a[], int n, int k);
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) Напишите функцию int sumHours(int a[], int n). Она возвращает сумму занятых ячеек. Печатает main.
+    // С клавиатуры вводят 4, затем 3 6 6 1. Это километры по четырём часам.На экране одна строка — сумма.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > CAP)
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //printRow(a, n);
+// здесь }
+
+    //void printRow(int a[], int n)
+    //{
+    //    for (int i = 0; i < n; i = i + 1)
+    //    {
+    //        if (i > 0) 
+    //        {
+    //            cout << " ";
+    //        }
+    //
+    //        cout << a[i];
+    //    }
+    //
+    //cout << endl;
+    //}
+
+
+    // 2) Напишите функцию int firstAbove(int a[], int n, int limit). Она возвращает индекс первого значения, которое строго больше порога.
+    // Равное порогу не подходит. Если такого значения нет, функция возвращает −1, а слово «нет» печатает main.Ряд температур : 70 90 95 80.
+    // Первый запуск : порог 90. Второй запуск : тот же ряд и порог 100
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100) {
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1) {
+    //    cin >> a[i];
+    //}
+
+    //cout << sum(a, n) << endl;
+
+// здесь }
+
+    //int sum(int a[], int n)
+    //{
+    //    int total = 0;
+
+    //    for (int i = 0; i < n; i = i + 1) {
+    //        total = total + a[i];
+    //    }
+
+    //    return total;
+    //}
+
+
+    // 3) Напишите функцию void doubleEach(int a[], int n). Она удваивает каждую занятую ячейку и ничего не печатает. Печать после вызова
+    // делает main, одной строкой через пробел.С клавиатуры вводят 3, затем 2 4 6.
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100) {
+    //    cout << "нет набора" << endl;
+    //    return 0;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1) {
+    //    cin >> a[i];
+    //}
+
+    //int x;
+    //cin >> x;
+
+    //int place = findFirst(a, n, x);
+
+    //if (place == -1) {
+    //    cout << "нет" << endl;
+    //}
+    //else {
+    //    cout << place << endl;
+    //}
+
+// здесь }
+
+    //int findFirst(int a[], int n, int x)
+    //{
+    //    for (int i = 0; i < n; i = i + 1) {
+    //        if (a[i] == x) {
+    //            return i;
+    //        }
+    //    }
+
+    //    return -1;
+    //}
+
+
+    // 4) Напишите функцию void reverseHeights(int a[], int n). Она разворачивает ряд на месте через temp. Это не сортировка.
+    // Печатает main после вызова. С клавиатуры вводят 3, затем 50 70 40. На экране одна строка — новый порядок.
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100) 
+    //{
+    //    cout << "нет набора" << endl;
+    //    return 0;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //addOne(a, n);
+
+    //for (int i = 0; i < n; i = i + 1) 
+    //{
+    //    if (i > 0) {
+    //        cout << " ";
+    //    }
+    //    cout << a[i];
+    //}
+    //cout << endl;
+
+// здесь }
+
+    //void addOne(int a[], int n)
+    //{
+    //    for (int i = 0; i < n; i = i + 1) {
+    //        a[i] = a[i] + 1;
+    //    }
+    //}
+
+
+    // 5) Напишите функцию int minIndex(int a[], int n). Она возвращает индекс первого наименьшего значения. Сравнение строгое:
+    // равное число индекс не сдвигает. Печатает main. С клавиатуры вводят 4, затем 9 3 9 3. На экране одна строка — индекс.
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100) 
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1) 
+    //{
+    //    cin >> a[i];
+    //}
+
+    //reverseRow(a, n);
+
+    //for (int i = 0; i < n; i = i + 1) 
+    //{
+    //    if (i > 0) 
+    //    {
+    //        cout << " ";
+    //    }
+    //    cout << a[i];
+    //}
+    //cout << endl;
+
+   // здесь }
+
+    //void reverseRow(int a[], int n)
+    //{
+    //    int left = 0;
+    //    int right = n - 1;
+
+    //    while (left < right) 
+    //    {
+    //        int temp = a[left];
+    //        a[left] = a[right];
+    //        a[right] = temp;
+
+    //        left = left + 1;
+    //        right = right - 1;
+    //    }
+    //}
+
+
+    // 6) Напишите функцию int aboveMean(int a[], int n). Внутри неё посчитайте сумму и целое среднее sum / n. Верните,
+    // сколько ячеек строго больше этого среднего. Печатает main. С клавиатуры вводят 4, затем 1 1 1 9.
+    // На экране одна строка — сколько таких ячеек.
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100) 
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1) 
+    //{
+    //    cin >> a[i];
+    //}
+
+    //cout << minValue(a, n) << endl;
+
+// здесь }
+
+    //int minValue(int a[], int n)
+    //{
+    //    int best = a[0];
+
+    //    for (int i = 1; i < n; i = i + 1) {
+    //        if (a[i] < best) {
+    //            best = a[i];
+    //        }
+    //    }
+
+    //    return best;
+    //}
+
+
+    // 7) Напишите функцию void shiftLeft(int a[], int n). Она делает циклический сдвиг влево на одну позицию. Сначала запомните первую ячейку.
+    // Затем переписывайте слева направо: каждая ячейка получает следующую. В конец положите запомненное число. Функция ничего не печатает.
+    // Печатает main после вызова, одной строкой.С клавиатуры вводят 4, затем 5 6 7 8.
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100) 
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i = i + 1)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //int k;
+    //cin >> k;
+
+    //printAt(a, n, k);
+
+   
+}
+
+    //void printAt(int a[], int n, int k)
+    //{
+    //    if (k < 0 || k >= n) {
+    //        cout << "нет такого индекса" << endl;
+    //        return;
+    //    }
+
+    //    cout << a[k] << endl;
+    //}
+
+
+
