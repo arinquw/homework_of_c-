@@ -1,0 +1,177 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+int energy(int m, int v);
+int energy(int m, int v, int h);
+int mean(int a, int b);
+double mean(double a, double b);
+void show(int x);
+void show(int a[], int n);
+int travel(int v, int t);
+int travel(int v, int t, int a);
+int absolute(int x);
+double absolute(double x);
+int law(int u, int r);
+int law(int u, int r, int k);
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) Две функции energy. Первая принимает массу и скорость и возвращает m * v * v / 2. Вторая принимает ещё высоту
+    // и возвращает эту энергию плюс m * 10 * h. Ввод 2 3 4. Две строки: сначала без высоты, потом с высотой.
+
+    //int m, v, h;
+
+    //cin >> m >> v >> h;
+
+    //cout << energy(m, v) << endl;
+    //cout << energy(m, v, h) << endl;
+// здесь }
+
+    //int energy(int m, int v)
+    //{
+    //    return m * v * v / 2;
+    //}
+
+    //int energy(int m, int v, int h)
+    //{
+    //    return m * v * v / 2 + m * 10 * h;
+    //}
+
+
+    // 2) Две функции mean. Целая принимает два int и возвращает (a + b) / 2. Дробная принимает два double и возвращает
+    // (a + b) / 2.0. Ввод 5 2. Первая строка — целое среднее, вторая — дробное. На второй строке должно быть 3.5.
+
+    //int a, b;
+
+    //cin >> a >> b;
+
+    //cout << mean(a, b) << endl;
+    //cout << mean(double(a), double(b)) << endl;
+// здесь }
+
+    //int mean(int a, int b)
+    //{
+    //    return (a + b) / 2;
+    //}
+
+    //double mean(double a, double b)
+    //{
+    //    return (a + b) / 2.0;
+    //}
+
+
+    // 3) Две функции show. Одна принимает одно int и печатает его. Другая принимает ряд и длину и печатает ряд одной строкой.
+    // Ввод 15, затем 3, затем 2 5 10. Две строки.
+
+    //int x;
+    //int n;
+    //int a[100];
+
+    //cin >> x;
+    //show(x);
+
+    //cin >> n;
+
+    //for (int i = 0; i < n; i++) 
+    //{
+    //    cin >> a[i];
+    //}
+
+    //show(a, n);
+// здесь }
+
+    //void show(int x)
+    //{
+    //    cout << x << endl;
+    //}
+
+    //void show(int a[], int n)
+    //{
+    //    for (int i = 0; i < n; i++) 
+    //    {
+    //        cout << a[i] << " ";
+    //    }
+    //    cout << endl;
+    //}
+
+
+    // 4)  Две функции travel. Первая возвращает v * t. Вторая принимает ещё ускорение
+    // и возвращает v * t + (a * t * t) / 2. Ввод 5 2 4. Две строки.
+
+    //int v, t, a;
+
+    //cin >> v >> t >> a;
+
+    //cout << travel(v, t) << endl;
+    //cout << travel(v, t, a) << endl;
+// здесь }
+
+    //int travel(int v, int t)
+    //{
+    //    return v * t;
+    //}
+
+    //int travel(int v, int t, int a)
+    //{
+    //    return v * t + (a * t * t) / 2;
+    //}
+
+
+    // 5)  Две функции absolute. Одна для int, другая для double. Знак минус снимается, 
+    // ноль остаётся нулём. Ввод -6 -1.5. Две строки.
+
+    //int n;
+    //double x;
+
+    //cin >> n >> x;
+
+    //cout << absolute(n) << endl;
+    //cout << absolute(x) << endl;
+// здесь }
+
+    //int absolute(int x)
+    //{
+    //    if (x < 0) 
+    //    {
+    //        return -x;
+    //    }
+    //    return x;
+    //}
+
+    //double absolute(double x)
+    //{
+    //    if (x < 0) 
+    //    {
+    //        return -x;
+    //    }
+    //    return x;
+    //}
+
+
+    // 6) Две функции law. Первая принимает напряжение и сопротивление и возвращает ток U / R. Вторая принимает
+    // те же два числа и третье, которое в формулу не входит: оно только выбирает другое тело. Второе тело
+    // возвращает мощность U * U / R. Ввод 12 3 0. Две строки. Вызов из двух одинаковых int без третьего
+    // числа должен попасть в ток, не в мощность.
+
+    //int u, r, k;
+
+    //cin >> u >> r >> k;
+
+    //cout << law(u, r) << endl;
+    //cout << law(u, r, k) << endl;
+// здесь }
+
+    //int law(int u, int r)
+    //{
+    //    return u / r;
+    //}
+
+    //int law(int u, int r, int k)
+    //{
+    //    return u * u / r;
+    //}
+
