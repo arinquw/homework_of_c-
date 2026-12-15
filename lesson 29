@@ -1,0 +1,302 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+int sum(int a[], int n);
+int maxValue(int a[], int n);
+int position(int v0, int a, int t);
+int removeAt(int a[], int n, int k);
+int sum(int a[], int n);
+int findFirst(int a[], int n, int x);
+int sumWork(int a[], int n);
+int work(int F, int s);
+int work(int a[], int n);
+void shiftLeft(int a[], int n);
+void print(int a[], int n);
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    // 1) Прочитайте n скоростей. Если n вне 1…100, одна строка «нет набора», функции ряда не вызывайте. Иначе sum 
+    // возвращает сумму, maxValue возвращает максимум, сравнение строгое. main печатает две строки.
+    // Первый запуск : ввод 3, затем 9 2 9. Второй запуск : n равно 0.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > CAP)
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i++)
+    //{
+    //    cin >> a[i];
+    //}
+    //cout << sum(a, n) << endl;
+    //cout << maxValue(a, n) << endl;
+
+// }
+
+    //int sum(int a[], int n)
+    //{
+    //    int s = 0;
+
+    //    for (int i = 0; i < n; i++)
+    //    {
+    //        s = s + a[i];
+    //    }
+
+    //    return s;
+    //}
+
+    //int maxValue(int a[], int n)
+    //{
+    //    int max = a[0];
+
+    //    for (int i = 1; i < n; i++)
+    //    {
+    //        if (a[i] > max)
+    //        {
+    //            max = a[i];
+    //        }
+    //    }
+
+    //    return max;
+    //}
+
+
+    // 2) Функция position принимает v0, a и t и возвращает v0 * t + (a * t * t) / 2. Деление целое. С клавиатуры ничего не читают.
+    // В main цикл по t от 1 до 3 вызывает её при v0 равном 4 и a равном 2 и печатает результат. На экране три строки.
+
+    //for (int t = 1; t <= 3; t++)
+    //{
+    //    cout << position(4, 2, t) << endl;
+    //}
+// }
+
+    //int position(int v0, int a, int t)
+    //{
+    //    return v0 * t + (a * t * t) / 2;
+    //}
+
+
+    // 3) removeAt удаляет ячейку и возвращает новую длину. main пишет n = removeAt(...). Затем sum считает сумму
+    // уже по новой длине. Если индекс плохой, main печатает «нет такого индекса» и ряд не печатает. Ряд: 3 8 3 1.
+    // Первый запуск : индекс 1. Напечатайте ряд и сумму.Второй запуск : тот же ряд и индекс 6.
+
+    //int a[4] = { 3, 8, 3, 1 };
+    //int n = 4;
+    //int k;
+
+    //cin >> k;
+
+    //if (k < 0 || k >= n)
+    //{
+    //    cout << "нет такого индекса" << endl;
+    //}
+
+    //n = removeAt(a, n, k);
+
+    //for (int i = 0; i < n; i++)
+    //{
+    //    if (i > 0) cout << " ";
+    //    cout << a[i];
+    //}
+
+    //cout << endl;
+    //cout << sum(a, n) << endl;
+
+// }
+
+    //int removeAt(int a[], int n, int k)
+    //{
+    //    for (int i = k; i < n - 1; i++)
+    //    {
+    //        a[i] = a[i + 1];
+    //    }
+
+    //    return n - 1;
+    //}
+
+    //int sum(int a[], int n)
+    //{
+    //    int s = 0;
+
+    //    for (int i = 0; i < n; i++)
+    //    {
+    //        s = s + a[i];
+    //    }
+
+    //    return s;
+    //}
+
+
+    // 4) findFirst возвращает индекс первого вхождения или −1. Слово «нет» печатает main.
+    // Ряд: 1 4 4 2. Первый запуск : ищут 4. Второй запуск : тот же ряд и число 7.
+
+    //int a[4] = { 1, 4, 4, 2 };
+    //int n = 4;
+    //int x;
+
+    //cin >> x;
+
+    //int index = findFirst(a, n, x);
+
+    //if (index == -1)
+    //{
+    //    cout << "нет" << endl;
+    //}
+    //else
+    //{
+    //    cout << index << endl;
+    //}
+
+// }
+
+    //int findFirst(int a[], int n, int x)
+    //{
+    //    for (int i = 0; i < n; i++)
+    //    {
+    //        if (a[i] == x)
+    //        {
+    //            return i;
+    //        }
+    //    }
+
+    //    return -1;
+    //}
+
+
+    // 5) Прочитайте n и n чисел. Функция sumWork возвращает сумму. Печатать ряд до чтения нельзя: ячейки ещё пустые,
+    // такой порядок не запускайте. С клавиатуры вводят 4, затем 1 0 1 0. На экране одна строка — сумма.
+
+    //const int CAP = 100;
+    //int a[CAP];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > CAP)
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i++)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //cout << sumWork(a, n) << endl;
+
+// }
+
+    //int sumWork(int a[], int n)
+    //{
+    //    int sum = 0;
+
+    //    for (int i = 0; i < n; i++)
+    //    {
+    //        sum = sum + a[i];
+    //    }
+
+    //    return sum;
+    //}
+
+
+    // 6) Две функции с именем work. Первая принимает силу и путь и возвращает F * s. Вторая принимает ряд и
+    // длину и возвращает сумму. С клавиатуры вводят 3 и 5, затем длину 4, затем 1 1 1 1. На экране две строки.
+
+    //int F, s;
+    //int a[100];
+    //int n;
+
+    //cin >> F >> s;
+    //cout << work(F, s) << endl;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100)
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i++)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //cout << work(a, n) << endl;
+
+// }
+
+    //int work(int F, int s)
+    //{
+    //    return F * s;
+    //}
+
+    //int work(int a[], int n)
+    //{
+    //    int sum = 0;
+
+    //    for (int i = 0; i < n; i++)
+    //    {
+    //        sum = sum + a[i];
+    //    }
+
+    //    return sum;
+    //}
+
+
+    // 7) Функция shiftLeft делает циклический сдвиг влево на одну позицию. Сначала запомните первую ячейку, затем переписывайте
+    // слева направо, в конец положите запомненное. Длина не меняется, возвращать её не нужно. Печатает другая функция.
+    // С клавиатуры вводят 5, затем 4 5 6 7 8. На экране одна строка.
+
+    //int a[100];
+    //int n;
+
+    //cin >> n;
+
+    //if (n < 1 || n > 100)
+    //{
+    //    cout << "нет набора" << endl;
+    //}
+
+    //for (int i = 0; i < n; i++)
+    //{
+    //    cin >> a[i];
+    //}
+
+    //shiftLeft(a, n);
+    //print(a, n);
+
+// }
+
+    //void shiftLeft(int a[], int n)
+    //{
+    //    int temp = a[0];
+
+    //    for (int i = 0; i < n - 1; i++)
+    //    {
+    //        a[i] = a[i + 1];
+    //    }
+
+    //    a[n - 1] = temp;
+    //}
+
+    //void print(int a[], int n)
+    //{
+    //    for (int i = 0; i < n; i++)
+    //    {
+    //        cout << a[i] << " ";
+    //    }
+
+    //    cout << endl;
+    //}
+
+
