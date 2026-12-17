@@ -1,0 +1,178 @@
+#include <iostream>
+#include <windows.h>
+using namespace std;
+
+void boost(int* p, int a);
+void swap2(int* a, int* b);
+void setLevel(int* p, int value);
+void writeSquare(int* p, int side);
+
+int main()
+{
+    SetConsoleCP(CP_UTF8);
+    SetConsoleOutputCP(CP_UTF8);
+
+    //1) Прочитайте ширину в width. Указатель p хранит адрес width. Напечатайте *p. Второй строкой, если p
+    // хранит адрес width, напечатайте «тот же». С клавиатуры вводят 16. Число адреса на экран не выводите.
+
+    //int width;
+    //cin >> width;
+
+    //int* p;
+    //p = &width;
+    //
+    //cout << *p << endl;
+
+    //if (p == &width)
+    //{
+    //    cout << "тот же" << endl;
+    //}
+    //else
+    //{
+    //    cout << "другой" << endl;
+    //}
+//}
+
+
+    // 2) Напишите void boost(int *p, int a). Если p пустой, функция печатает «пусто» и ничего не пишет. Иначе
+    // делает *p = *p + a. В main скорость равна 6, с клавиатуры её не читают.Три раза вызовите boost с
+    // адресом этой скорости и прибавкой 4. После трёх вызовов main печатает скорость. На экране одна строка.
+
+    //int speed = 6;
+
+    //boost(&speed, 4);
+    //boost(&speed, 4);
+    //boost(&speed, 4);
+
+    //cout << speed << endl;
+
+//}
+
+    //void boost(int* p, int a)
+    //{
+    //    if (p == nullptr)
+    //    {
+    //        cout << "пусто" << endl;
+    //        return;
+    //    }
+
+    //    *p = *p + a;
+    //}
+
+
+    // 3) Прочитайте температуру x. Указатели p и q смотрят на неё. Через q утройте значение: *q = *q * 3.
+    // Напечатайте* p.С клавиатуры вводят 5. На экране одна строка.
+
+    //int x;
+    //cin >> x;
+
+    //int* p;
+    //int* q;
+
+    //p = &x;
+    //q = &x;
+
+    //*q = *q * 3;
+
+    //cout << *p << endl;
+
+// }
+
+
+    // 4) Напишите функцию, которая принимает два адреса и меняет давления через temp. Пустой адрес печатает
+    // «пусто» и обмен не делает. С клавиатуры вводят 101 и 98. На экране одна строка : сначала новое первое,
+    // пробел, новое второе.
+
+    //int x, y;
+
+    //cin >> x >> y;
+
+    //swap2(&x, &y);
+
+    //cout << x << " " << y << endl;
+
+// }
+
+    //void swap2(int* a, int* b)
+    //{
+    //    if (a == nullptr || b == nullptr)
+    //    {
+    //        cout << "пусто" << endl;
+    //        return;
+    //    }
+
+    //    int temp = *a;
+    //    *a = *b;
+    //    *b = temp;
+    //}
+
+
+    // 5) Напишите void setLevel(int *p, int value). Если адрес пустой, функция печатает «пусто» и не пишет. 
+    // Иначе кладёт value в ячейку. Сначала вызов с nullptr и числом 30: клавиатуру не читают.Затем прочитайте 
+    // v равное 0 и вызовите setLevel с адресом v и числом 30. main печатает v. На экране две строки.
+
+    //setLevel(nullptr, 30);
+
+    //int v;
+    //cin >> v;
+
+    //setLevel(&v, 30);
+
+    //cout << v << endl;
+
+// }
+
+    //void setLevel(int* p, int value)
+    //{
+    //    if (p == nullptr)
+    //    {
+    //        cout << "пусто" << endl;
+    //        return;
+    //    }
+
+    //    *p = value;
+    //}
+    
+
+    // 6) Напишите void writeSquare(int *p, int side). Если адрес пустой, функция печатает «пусто» и не пишет.
+    // Иначе записывает в ячейку side * side. В main объявите area, вызовите writeSquare(&area, 6) и 
+    // напечатайте area.С клавиатуры ничего не читают.На экране одна строка.
+
+    //int area;
+
+    //writeSquare(&area, 6);
+
+    //cout << area << endl;
+
+// }
+
+    //void writeSquare(int* p, int side)
+    //{
+    //    if (p == nullptr)
+    //    {
+    //        cout << "пусто" << endl;
+    //        return;
+    //    }
+
+    //    *p = side * side;
+    //}
+
+
+    // 7) Прочитайте x. Направьте p на x и выполните *p = 0. Напечатайте* p и следующей строкой x.
+    // С клавиатуры вводят 13. На экране две строки.
+
+    int x;
+
+    cin >> x;
+
+    int* p;
+    p = &x;
+
+    *p = 0;
+
+    cout << *p << endl;
+    cout << x << endl;
+
+}
+
+
